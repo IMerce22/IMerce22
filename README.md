@@ -1,8 +1,6 @@
-## Hello, I am Inês Merce 👋
+<h1 align="center">👋 Hi, I'm Inês Merce</h1>
+<h3 align="center">📊 Data Analyst | Junior Analytics Engineer</h3>
 
-# 👋 Hi, I'm Inês Merce
-
-### 📊 Data Analyst | Junior Analytics Engineer
 
 ---
 
