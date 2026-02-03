@@ -32,6 +32,14 @@ I enjoy understanding real business problems, structuring complex information, a
 ![dbt](https://img.shields.io/badge/dbt-000?style=for-the-badge&logo=dbt)
 ![Looker](https://img.shields.io/badge/Looker-000?style=for-the-badge&logo=looker)
 ![PowerBI](https://img.shields.io/badge/PowerBI-000?style=for-the-badge&logo=powerbi)
+![Notion](https://img.shields.io/badge/Notion-000?style=for-the-badge&logo=notion)
+![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS%20Code-000?style=for-the-badge&logo=visualstudiocode)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-000?style=for-the-badge&logo=googlecloud)
+![dbt](https://img.shields.io/badge/dbt-000?style=for-the-badge&logo=dbt)
+![Fivetran](https://img.shields.io/badge/Fivetran-000?style=for-the-badge&logo=fivetran)
+![Zapier](https://img.shields.io/badge/Zapier-000?style=for-the-badge&logo=zapier)
 
 ---
 
